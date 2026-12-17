@@ -1,0 +1,20 @@
+# SQLite databases and sidecar files
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Python and pytest caches
+__pycache__/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+.venv-*/
+venv-*/
+.env/
+env/
+ENV/
+virtualenv/
+.conda/
